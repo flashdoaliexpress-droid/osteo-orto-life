@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Osteo Orto Life — Fisioterapia Osteopática com Dr. Matheus Souza Rocha. Tratamento personalizado para dores musculares, articulares e bem-estar geral em Belo Horizonte." />
+  <title>Osteo Orto Life | Fisioterapia Osteopática</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="Imagens/Logo do site.png" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" role="banner">
+    <div class="navbar__inner">
+      <a href="#inicio" aria-label="Osteo Orto Life - Início">
+        <img src="Imagens/Logo do site.png" alt="Osteo Orto Life" class="navbar__logo" />
+      </a>
+
+      <nav aria-label="Menu principal">
+        <ul class="navbar__nav">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#especialidades">Especialidades</a></li>
+          <li><a href="#avaliacoes">Avaliações</a></li>
+        </ul>
+      </nav>
+
+      <a href="https://wa.me/5531999999999?text=Olá%2C%20gostaria%20de%20agendar%20uma%20consulta%20na%20Osteo%20Orto%20Life."
+         class="btn btn--solid navbar__cta"
+         target="_blank"
+         rel="noopener noreferrer">
+        Agendar Consulta
+      </a>
+
+      <button class="navbar__hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="inicio" class="hero" aria-label="Seção principal">
+    <div class="hero__bg" role="img" aria-label="Dr. Matheus Souza Rocha em atendimento"></div>
+    <div class="hero__overlay"></div>
+
+    <div class="hero__content">
+      <div class="hero__tag reveal">
+        Osteopatia & Fisioterapia
+      </div>
+
+      <h1 class="hero__title reveal reveal-delay-1">
+        Dor persistente?<br />
+        Chega de apenas<br />
+        <em>"apagar incêndios".</em>
+      </h1>
+
+      <p class="hero__subtitle reveal reveal-delay-2">
+        Com a Osteopatia, vamos direto à raiz do problema,
+        não só ao sintoma. Recupere sua liberdade de
+        movimento com uma abordagem precisa e eficaz.
+      </p>
+
+      <div class="hero__actions reveal reveal-delay-3">
+        <a href="https://wa.me/5531999999999?text=Olá%2C%20quero%20viver%20sem%20dor!%20Gostaria%20de%20agendar%20minha%20avaliação."
+           class="btn btn--solid"
+           target="_blank"
+           rel="noopener noreferrer">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          Quero viver sem dor
+        </a>
+        <a href="#sobre" class="btn btn--white" style="color: var(--black); background: rgba(255,255,255,0.12); border-color: rgba(255,255,255,0.3); color: white;">
+          Conhecer mais
+        </a>
+      </div>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">Scroll</div>
+  </section>
+
+  <!-- ===================== DIFERENCIAIS ===================== -->
+  <section id="diferenciais" class="diferenciais">
+    <div class="container">
+      <div class="diferenciais__header">
+        <span class="section-label reveal">Por que a Osteopatia?</span>
+        <h2 class="section-title reveal reveal-delay-1">
+          Uma abordagem que vai<br />além do sintoma
+        </h2>
+        <p class="section-sub reveal reveal-delay-2">
+          Tratamos o corpo como um todo integrado, identificando
+          e resolvendo a causa real do seu desconforto.
+        </p>
+      </div>
+
+      <div class="diferenciais__grid">
+
+        <!-- Card 1 -->
+        <div class="diferencial-card reveal">
+          <div class="diferencial-card__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2a7 7 0 0 1 7 7c0 4-3 6-5 8l-2 2-2-2c-2-2-5-4-5-8a7 7 0 0 1 7-7z"/>
+              <circle cx="12" cy="9" r="2"/>
+            </svg>
+          </div>
+          <h3>Eliminar dores musculares e articulares</h3>
+          <p>Identificamos a origem do problema para tratamentos mais efetivos e resultados duradouros.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="diferencial-card reveal reveal-delay-1">
+          <div class="diferencial-card__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2v20M2 12h20"/>
+              <path d="M7 7l10 10M17 7L7 17"/>
+            </svg>
+          </div>
+          <h3>Melhorar a postura e a flexibilidade</h3>
+          <p>Reequilibramos as estruturas do corpo para que você se mova com mais leveza e conforto no dia a dia.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="diferencial-card reveal reveal-delay-2">
+          <div class="diferencial-card__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+            </svg>
+          </div>
+          <h3>Prevenir lesões e aumentar o desempenho</h3>
+          <p>Trabalhamos o corpo de forma preventiva, potencializando a performance esportiva com segurança.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="diferencial-card reveal reveal-delay-3">
+          <div class="diferencial-card__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </div>
+          <h3>Promover bem-estar e saúde inteligente</h3>
+          <p>Estimulamos a autocura natural do organismo, promovendo equilíbrio físico e emocional completo.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SOBRE ===================== -->
+  <section id="sobre" class="sobre">
+    <div class="container">
+      <div class="sobre__inner">
+
+        <div class="sobre__image-wrap reveal">
+          <img
+            src="Imagens/Imagem SOBRE.png"
+            alt="Dr. Matheus Souza Rocha, Fisioterapeuta Osteopata"
+            class="sobre__img"
+            loading="lazy"
+          />
+          <div class="sobre__badge">
+            <div class="sobre__badge-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                <polyline points="22 4 12 14.01 9 11.01"/>
+              </svg>
+            </div>
+            <div class="sobre__badge-text">
+              <strong>+500 pacientes</strong>
+              <span>tratados com sucesso</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sobre__content reveal reveal-delay-2">
+          <span class="section-label">Sobre o Especialista</span>
+          <h2 class="section-title">Dr. Matheus<br />Souza Rocha</h2>
+          <p class="sobre__role" style="color: var(--accent); font-weight: 600; font-size: 0.95rem; margin-bottom: 24px;">Fisioterapeuta Osteopata · CREFITO</p>
+          <p class="section-sub" style="margin-bottom: 28px;">
+            Dr. Matheus Souza Rocha é Fisioterapeuta Osteopata dedicado a transformar
+            a saúde de seus pacientes através de um atendimento humanizado, atencioso
+            e técnico. Na Osteo Orto Life, cada tratamento é personalizado, respeitando
+            o tempo e as queixas individuais para garantir resultados duradouros.
+          </p>
+          <p class="section-sub" style="margin-bottom: 0;">
+            Com formação especializada e atualização constante, o Dr. Matheus une o
+            rigor técnico da fisioterapia ao olhar global da osteopatia para oferecer
+            o cuidado que seu corpo merece.
+          </p>
+
+          <div class="sobre__stats">
+            <div class="sobre__stat">
+              <strong class="counter" data-target="500" data-suffix="+">0+</strong>
+              <span>Pacientes atendidos</span>
+            </div>
+            <div class="sobre__stat">
+              <strong class="counter" data-target="5" data-suffix=" anos">0 anos</strong>
+              <span>De experiência clínica</span>
+            </div>
+            <div class="sobre__stat">
+              <strong>5.0</strong>
+              <span>Avaliação no Google</span>
+            </div>
+          </div>
+
+          <a href="https://wa.me/5531999999999?text=Olá%20Dr.%20Matheus%2C%20gostaria%20de%20agendar%20uma%20consulta."
+             class="btn btn--solid"
+             style="margin-top: 36px;"
+             target="_blank"
+             rel="noopener noreferrer">
+            Agendar com o Dr. Matheus
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ESPECIALIDADES ===================== -->
+  <section id="especialidades" class="especialidades">
+    <div class="container">
+      <div class="especialidades__header">
+        <span class="section-label reveal">O que tratamos</span>
+        <h2 class="section-title reveal reveal-delay-1">
+          Especialidades da<br />Osteo Orto Life
+        </h2>
+        <p class="section-sub reveal reveal-delay-2">
+          Soluções precisas para diferentes fases da vida,
+          do bebê ao adulto ativo.
+        </p>
+      </div>
+
+      <div class="especialidades__tabs reveal reveal-delay-3">
+        <button class="tab-btn active" data-tab="adultos">Adultos</button>
+        <button class="tab-btn" data-tab="pediatria">Bebês &amp; Pediatria</button>
+      </div>
+
+      <!-- Adultos -->
+      <div class="especialidades__grid especialidades__group" data-group="adultos">
+
+        <div class="especialidade-card reveal">
+          <div class="especialidade-card__dot"></div>
+          <div>
+            <h3>Dores na Coluna</h3>
+            <p>Tratamento de hérnias, lombalgias, cervicalgias e dores crônicas na coluna vertebral.</p>
+          </div>
+        </div>
+
+        <div class="especialidade-card reveal reveal-delay-1">
+          <div class="especialidade-card__dot"></div>
+          <div>
+            <h3>Desconfortos Abdominais</h3>
+            <p>Abordagem visceral para alívio de tensões abdominais e melhora da função digestiva.</p>
+          </div>
+        </div>
+
+        <div class="especialidade-card reveal reveal-delay-2">
+          <div class="especialidade-card__dot"></div>
+          <div>
+            <h3>Problemas Gástricos e Intestinais</h3>
+            <p>Tratamento de estômago, intestino e órgãos relacionados através da osteopatia visceral.</p>
+          </div>
+        </div>
+
+        <div class="especialidade-card reveal">
+          <div class="especialidade-card__dot"></div>
+          <div>
+            <h3>Dores de Cabeça e Enxaqueca</h3>
+            <p>Liberações craniossacrais e técnicas osteopáticas para redução da frequência e intensidade.</p>
+          </div>
+        </div>
+
+        <div class="especialidade-card reveal reveal-delay-1">
+          <div class="especialidade-card__dot"></div>
+          <div>
+            <h3>Vertigens e Zumbidos</h3>
+            <p>Tratamento das estruturas cranianas e cervicais relacionadas ao equilíbrio e audição.</p>
+          </div>
+        </div>
+
+        <div class="especialidade-card reveal reveal-delay-2">
+          <div class="especialidade-card__dot"></div>
+          <div>
+            <h3>Correção Postural</h3>
+            <p>Avaliação e reequilíbrio global das cadeias musculares para uma postura saudável e funcional.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Pediatria -->
+      <div class="especialidades__grid especialidades__group" data-group="pediatria" style="display: none;">
+
+        <div class="especialidade-card reveal">
+          <div class="especialidade-card__dot"></div>
+          <div>
+            <h3>Torcicolo Congênito</h3>
+            <p>Técnicas suaves e seguras para liberar a tensão muscular cervical em bebês desde o nascimento.</p>
+          </div>
+        </div>
+
+        <div class="especialidade-card reveal reveal-delay-1">
+          <div class="especialidade-card__dot"></div>
+          <div>
+            <h3>Refluxo em Bebês</h3>
+            <p>Abordagem osteopática visceral para melhorar a função digestiva e reduzir o refluxo infantil.</p>
+          </div>
+        </div>
+
+        <div class="especialidade-card reveal reveal-delay-2">
+          <div class="especialidade-card__dot"></div>
+          <div>
+            <h3>Cólicas Infantis</h3>
+            <p>Manobras suaves que aliviam tensões abdominais e promovem bem-estar ao bebê e à família.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== AVALIAÇÕES ===================== -->
+  <section id="avaliacoes" class="avaliacoes">
+    <div class="container">
+      <div class="avaliacoes__header">
+        <span class="section-label reveal">Avaliações</span>
+        <h2 class="section-title reveal reveal-delay-1">
+          O que nossos pacientes dizem
+        </h2>
+        <p class="section-sub reveal reveal-delay-2">
+          Cada relato é fruto de um atendimento individualizado
+          e resultados que transformam vidas.
+        </p>
+      </div>
+
+      <div class="avaliacoes__rating reveal">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#F59E0B"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <strong>5.0</strong>
+        <span>Avaliação média no Google · +50 avaliações</span>
+      </div>
+
+      <div class="avaliacoes__grid">
+
+        <!-- Depoimento 1 -->
+        <article class="avaliacao-card reveal">
+          <div class="avaliacao-card__stars" aria-label="5 estrelas">
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="avaliacao-card__text">
+            "Excelente experiência. Treinamento físico personalizado e com uma
+            cuidadosa supervisão. Me sinto muito mais disposto e sem as dores
+            que me incomodavam há meses."
+          </p>
+          <div class="avaliacao-card__author">
+            <div class="avaliacao-card__avatar">JM</div>
+            <div class="avaliacao-card__author-info">
+              <strong>João M.</strong>
+              <span>Paciente · Google Review</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Depoimento 2 -->
+        <article class="avaliacao-card reveal reveal-delay-1">
+          <div class="avaliacao-card__stars" aria-label="5 estrelas">
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="avaliacao-card__text">
+            "Doutor muito atencioso e paciente! Segunda consulta com ele, mas desde
+            a primeira houve muito melhora no meu problema de enxaqueca, e ajudou
+            até com outras coisas! Foi indicação da minha irmã, e posso indicar para
+            quem está procurando! Um ótimo atendimento!"
+          </p>
+          <div class="avaliacao-card__author">
+            <div class="avaliacao-card__avatar">CS</div>
+            <div class="avaliacao-card__author-info">
+              <strong>Camila S.</strong>
+              <span>Paciente · Google Review</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Depoimento 3 -->
+        <article class="avaliacao-card reveal reveal-delay-2">
+          <div class="avaliacao-card__stars" aria-label="5 estrelas">
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="avaliacao-card__text">
+            "Gostaria de registrar minha experiência positiva na clínica Osteo Orto Life.
+            Fui muito bem recebida desde o primeiro atendimento e senti um ambiente
+            acolhedor e profissional. O fisioterapeuta Mateus demonstrou grande atenção
+            às minhas necessidades, explicando cada etapa do tratamento com clareza e
+            paciência... me trouxe confiança e segurança durante todo o processo."
+          </p>
+          <div class="avaliacao-card__author">
+            <div class="avaliacao-card__avatar">AF</div>
+            <div class="avaliacao-card__author-info">
+              <strong>Ana F.</strong>
+              <span>Paciente · Google Review</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA FINAL ===================== -->
+  <section class="cta-final" aria-label="Agende sua avaliação">
+    <div class="cta-final__bg" role="img" aria-label="Dr. Matheus Souza Rocha"></div>
+    <div class="cta-final__overlay"></div>
+
+    <div class="cta-final__content">
+      <span class="cta-final__label reveal">Osteo Orto Life</span>
+      <h2 class="reveal reveal-delay-1">
+        Sua recuperação de forma<br />inteligente e sem rodeios.
+      </h2>
+      <p class="reveal reveal-delay-2">
+        Chega de conviver com a dor. Agende sua avaliação e
+        descubra como a osteopatia pode transformar sua qualidade
+        de vida de forma definitiva.
+      </p>
+      <a href="https://wa.me/5531999999999?text=Olá%2C%20gostaria%20de%20agendar%20minha%20avaliação%20na%20Osteo%20Orto%20Life."
+         class="btn btn--solid reveal reveal-delay-3"
+         target="_blank"
+         rel="noopener noreferrer"
+         style="font-size: 1rem; padding: 16px 36px;">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        Agende sua avaliação agora
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+
+        <!-- Brand -->
+        <div class="footer__brand">
+          <img src="Imagens/Logo do site.png" alt="Osteo Orto Life" class="footer__logo" />
+          <p>
+            Fisioterapia Osteopática de alto padrão, com atendimento
+            humanizado e resultados que transformam vidas.
+          </p>
+          <div class="footer__social">
+            <!-- Instagram -->
+            <a href="#" class="social-btn" aria-label="Instagram da Osteo Orto Life" target="_blank" rel="noopener noreferrer">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+            </a>
+            <!-- Facebook -->
+            <a href="#" class="social-btn" aria-label="Facebook da Osteo Orto Life" target="_blank" rel="noopener noreferrer">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <!-- WhatsApp -->
+            <a href="https://wa.me/5531999999999" class="social-btn" aria-label="WhatsApp da Osteo Orto Life" target="_blank" rel="noopener noreferrer">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Links -->
+        <div class="footer__col">
+          <h4>Navegação</h4>
+          <ul class="footer__links">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#sobre">Sobre o Dr. Matheus</a></li>
+            <li><a href="#especialidades">Especialidades</a></li>
+            <li><a href="#avaliacoes">Avaliações</a></li>
+          </ul>
+        </div>
+
+        <!-- Especialidades -->
+        <div class="footer__col">
+          <h4>Especialidades</h4>
+          <ul class="footer__links">
+            <li><a href="#especialidades">Dores na Coluna</a></li>
+            <li><a href="#especialidades">Enxaqueca</a></li>
+            <li><a href="#especialidades">Correção Postural</a></li>
+            <li><a href="#especialidades">Pediatria</a></li>
+            <li><a href="#especialidades">Vertigens</a></li>
+          </ul>
+        </div>
+
+        <!-- Contato -->
+        <div class="footer__col">
+          <h4>Contato</h4>
+          <div class="footer__contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>Belo Horizonte, MG<br />Informe o endereço completo</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.16 6.16l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>(31) 9 9999-9999</span>
+          </div>
+          <a href="https://wa.me/5531999999999?text=Olá%2C%20gostaria%20de%20mais%20informações%20sobre%20a%20Osteo%20Orto%20Life."
+             class="footer__whatsapp"
+             target="_blank"
+             rel="noopener noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Falar no WhatsApp
+          </a>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2024 Osteo Orto Life · Dr. Matheus Souza Rocha — Todos os direitos reservados.</span>
+        <span>Desenvolvido com excelência.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>
